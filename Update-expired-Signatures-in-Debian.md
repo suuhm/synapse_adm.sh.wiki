@@ -5,7 +5,7 @@ gpg --verbose /usr/share/keyrings/matrix-org-archive-keyring.gpg
 
 wget -O /usr/share/keyrings/matrix-org-archive-keyring.gpg https://packages.matrix.org/debian/matrix-org-archive-keyring.gpg
 
-apt clea; apt update
+apt clean; apt update
 
 ```
 
